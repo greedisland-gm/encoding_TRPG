@@ -1,0 +1,5 @@
+{
+  "description": "A dark-themed TRPG Chat application where Gemini acts as an adaptive Game Master. Features dynamic system prompts and persistent game states.",
+  "requestFramePermissions": [],
+  "name": "App"
+}
